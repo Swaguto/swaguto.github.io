@@ -70,8 +70,8 @@ a:focus-visible,
 }
 
 .site-shell--home {
-  --home-gutter: max(2rem, 6vw);
-  width: min(calc(100% - 2 * var(--home-gutter)), 58rem);
+  --home-gutter: max(1rem, 3vw);
+  width: min(calc(100% - 2 * var(--home-gutter)), calc(50% + 29rem));
 }
 
 .site-shell > main {
