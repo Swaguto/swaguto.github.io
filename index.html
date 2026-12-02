@@ -1,0 +1,23 @@
+---
+layout: default
+---
+<header class="hero">
+  <h1>Machine learning<br> &amp; robotics.</h1>
+  <p>I’m {{ site.title | escape }}. I work on learning systems, from reinforcement learning experiments to robots that learn from video.</p>
+</header>
+
+<section class="home-section" aria-labelledby="writing">
+  <div class="section-heading">
+    <h2 id="writing">Recent writing</h2>
+    <a href="{{ '/writing/' | relative_url }}">All writing</a>
+  </div>
+  {% include post-list.html limit=3 %}
+</section>
+
+<section class="home-section" aria-labelledby="projects">
+  <div class="section-heading">
+    <h2 id="projects">Selected projects</h2>
+    <a href="{{ '/projects/' | relative_url }}">All projects</a>
+  </div>
+  {% include project-list.html limit=2 %}
+</section>

@@ -1,0 +1,20 @@
+title: Rohith
+description: Projects and technical writing on machine learning and robotics.
+url: https://swaguto.github.io
+baseurl: ""
+github_profile: https://github.com/Swaguto
+permalink: /writing/:title/
+markdown: kramdown
+kramdown:
+  syntax_highlighter: rouge
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      section: writing
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock

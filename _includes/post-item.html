@@ -1,0 +1,7 @@
+<li class="entry">
+  <time class="entry-meta" datetime="{{ include.post.date | date_to_xmlschema }}">{{ include.post.date | date: include.date_format }}</time>
+  <div>
+    <h3><a href="{{ include.post.url | relative_url }}">{{ include.post.title | escape }}</a></h3>
+    {% if include.post.description %}<p>{{ include.post.description | escape }}</p>{% endif %}
+  </div>
+</li>

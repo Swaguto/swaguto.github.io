@@ -1,0 +1,26 @@
+---
+layout: default
+title: Writing
+description: Technical notes on machine learning, evaluation, and robotics.
+---
+<header class="page-heading">
+  <h1>Writing</h1>
+  <p>Technical notes on machine learning, evaluation, and robotics.</p>
+</header>
+
+<section aria-label="Writing archive">
+  {% assign year = "" %}
+  {% for post in site.posts %}
+    {% assign post_year = post.date | date: "%Y" %}
+    {% if post_year != year %}
+      {% unless forloop.first %}</ul>{% endunless %}
+      <h2 class="archive-year">{{ post_year }}</h2>
+      <ul class="entry-list" role="list">
+      {% assign year = post_year %}
+    {% endif %}
+    {% include post-item.html post=post date_format="%b %-d" %}
+    {% if forloop.last %}</ul>{% endif %}
+  {% else %}
+    <p class="lede">Posts will appear here as they are published.</p>
+  {% endfor %}
+</section>

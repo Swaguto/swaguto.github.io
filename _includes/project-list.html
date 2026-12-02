@@ -1,0 +1,12 @@
+{% assign heading = include.heading | default: "h3" %}
+<ul class="entry-list" role="list">
+  {% for project in site.data.projects limit: include.limit %}
+    <li class="entry">
+      <span class="entry-meta">{{ project.topic | escape }}</span>
+      <div>
+        <{{ heading }}><a href="{{ project.url }}">{{ project.title | escape }}</a></{{ heading }}>
+        <p>{{ project.description | escape }}</p>
+      </div>
+    </li>
+  {% endfor %}
+</ul>

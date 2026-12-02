@@ -1,0 +1,5 @@
+<ul class="entry-list" role="list">
+  {% for post in site.posts limit: include.limit %}
+    {% include post-item.html post=post date_format="%b %-d, %Y" %}
+  {% endfor %}
+</ul>
