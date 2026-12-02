@@ -2,6 +2,7 @@
 title: What a baseline tells you
 description: How a simple comparison can reveal what your model has actually learned.
 sample: true
+author: Portfolio demo
 ---
 
 Suppose a model flags defective parts on a production line. On a test set of 1,000 parts, it gets 98% accuracy. That sounds good until you count the defects. If only 20 parts are defective, a rule that accepts every part also gets 98%.

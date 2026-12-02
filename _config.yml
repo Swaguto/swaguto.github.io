@@ -1,8 +1,14 @@
-title: Rohith
+title: Rohith Iruku
+short_title: Rohith
+author: Rohith Iruku
 description: Projects and technical writing on machine learning and robotics.
 url: https://swaguto.github.io
 baseurl: ""
 github_profile: https://github.com/Swaguto
+linkedin_profile: https://www.linkedin.com/in/rohith-iruku-b2ab04255/
+contact_email: rohithiruku@gmail.com
+plugins:
+  - jekyll-feed
 permalink: /writing/:title/
 markdown: kramdown
 kramdown:

@@ -2,6 +2,7 @@
 title: A stable softmax in NumPy
 description: Why subtracting the largest logit keeps the probabilities intact and avoids overflow.
 sample: true
+author: Portfolio demo
 ---
 
 Softmax converts a vector of logits into probabilities. Each probability is the exponential of one logit divided by the sum of all the exponentials. The direct implementation can overflow. In double precision, even one logit of 1,000 is enough to produce an infinity when exponentiated.

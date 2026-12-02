@@ -2,6 +2,7 @@
 title: The gap between a replay and a policy
 description: What to measure when a robot has to recover from its own mistakes.
 sample: true
+author: Portfolio demo
 ---
 
 Imagine a simulated robot reaching for a mug. A recorded trajectory can show that the arm and gripper are capable of lifting it from a particular starting pose. A learned policy faces a different problem. It has to choose each action from the current observation as the scene changes.
