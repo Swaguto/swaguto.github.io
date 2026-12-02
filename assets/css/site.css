@@ -297,15 +297,7 @@ h1 {
 }
 
 .article-meta {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.35rem 0.65rem;
   margin-top: 1rem;
-}
-
-.article-meta span::before {
-  content: "·";
-  margin-right: 0.65rem;
 }
 
 .prose {

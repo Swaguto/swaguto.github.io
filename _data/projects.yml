@@ -1,12 +1,1 @@
-- title: From video to robot learning
-  topic: Robotics
-  url: https://github.com/Swaguto/NVIDIA-V2D-Challenge
-  description: A team project for NVIDIA’s Video-to-Data Challenge, using egocentric video to train a simulated humanoid to manipulate objects.
-- title: Inverted pendulum with DQN
-  topic: Reinforcement learning
-  url: https://github.com/Swaguto/Inverted-Pendulum-using-DQN
-  description: An experiment in balancing an inverted pendulum with a deep Q-network.
-- title: WATonomous ROS 2 assignment
-  topic: ROS 2
-  url: https://github.com/Swaguto/wato_asd_assignment_Rohith
-  description: An onboarding project for practicing ROS 2 in WATonomous’s autonomous systems development environment.
+[]

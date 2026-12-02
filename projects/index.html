@@ -8,6 +8,10 @@ description: Selected work in robotics, reinforcement learning, and ROS 2.
   <p>Experiments and team projects in robotics and reinforcement learning.</p>
 </header>
 
+{% if site.data.projects.size > 0 %}
 <section aria-label="Selected projects" class="project-section">
   {% include project-list.html heading="h2" %}
 </section>
+{% else %}
+<p class="lede">Projects will appear here as they are added.</p>
+{% endif %}

@@ -5,7 +5,7 @@ The source for [swaguto.github.io](https://swaguto.github.io/). GitHub Pages bui
 ## Edit the site
 
 - **Introduction** — Edit `index.html`. Profile links and the public email address are in `_config.yml`.
-- **Projects** — Update `_data/projects.yml`. The first two appear on the homepage.
+- **Projects** — Replace `[]` in `_data/projects.yml` with entries containing `title`, `topic`, `url`, and `description`. The first two appear on the homepage.
 - **Writing** — Add a Markdown file to `_posts/` named `YYYY-MM-DD-short-title.md`. The archive and homepage update automatically. Keep the filename stable to preserve its URL.
 
 Use this front matter for a new post.
@@ -17,7 +17,7 @@ description: A short sentence for the writing archive.
 ---
 ```
 
-The three initial posts use `sample: true` to display their status. Remove those files when you replace the examples with your writing. Use normal Markdown for headings and fenced code blocks. The softmax example shows how to include MathML for display equations.
+Write the article below the front matter using Markdown. Writing and Projects appear in the homepage and navigation when they have entries.
 
 ## Preview locally
 

@@ -16,11 +16,17 @@
   <div class="site-shell">
     <header class="site-header">
       <a class="wordmark" href="{{ '/' | relative_url }}">{{ site.short_title | escape }}</a>
+      {% if site.posts.size > 0 or site.data.projects.size > 0 %}
       <nav aria-label="Main navigation">
         <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Home</a>
+        {% if site.posts.size > 0 %}
         <a href="{{ '/writing/' | relative_url }}"{% if page.url == '/writing/' %} aria-current="page"{% elsif page.section == 'writing' %} aria-current="location"{% endif %}>Writing</a>
+        {% endif %}
+        {% if site.data.projects.size > 0 %}
         <a href="{{ '/projects/' | relative_url }}"{% if page.url == '/projects/' %} aria-current="page"{% endif %}>Projects</a>
+        {% endif %}
       </nav>
+      {% endif %}
     </header>
 
     <main id="main" tabindex="-1">

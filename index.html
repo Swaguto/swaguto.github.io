@@ -7,6 +7,7 @@ layout: default
   {% include contact-links.html %}
 </header>
 
+{% if site.posts.size > 0 %}
 <section class="home-section" aria-labelledby="writing">
   <div class="section-heading">
     <h2 id="writing">Recent writing</h2>
@@ -14,7 +15,9 @@ layout: default
   </div>
   {% include post-list.html limit=3 %}
 </section>
+{% endif %}
 
+{% if site.data.projects.size > 0 %}
 <section class="home-section" aria-labelledby="projects">
   <div class="section-heading">
     <h2 id="projects">Selected projects</h2>
@@ -22,3 +25,4 @@ layout: default
   </div>
   {% include project-list.html limit=2 %}
 </section>
+{% endif %}

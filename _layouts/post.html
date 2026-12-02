@@ -7,7 +7,6 @@ layout: default
     <h1>{{ page.title | escape }}</h1>
     <p class="article-meta">
       <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>
-      {% if page.sample %}<span>Sample article</span>{% endif %}
     </p>
     {% if page.description %}<p class="lede">{{ page.description | escape }}</p>{% endif %}
   </header>

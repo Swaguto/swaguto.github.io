@@ -6,5 +6,5 @@ noindex: true
 ---
 <header class="page-heading">
   <h1>Page not found</h1>
-  <p><a href="{{ '/' | relative_url }}">Return home</a> or <a href="{{ '/writing/' | relative_url }}">browse the writing archive</a>.</p>
+  <p><a href="{{ '/' | relative_url }}">Return home</a>{% if site.posts.size > 0 %} or <a href="{{ '/writing/' | relative_url }}">browse the writing archive</a>{% endif %}.</p>
 </header>
