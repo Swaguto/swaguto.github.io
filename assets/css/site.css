@@ -70,8 +70,8 @@ a:focus-visible,
 }
 
 .site-shell--home {
-  --home-gutter: clamp(1.5rem, 3vw, 2.5rem);
-  width: calc(100% - 2 * var(--home-gutter));
+  --home-gutter: max(2rem, 6vw);
+  width: min(calc(100% - 2 * var(--home-gutter)), 58rem);
 }
 
 .site-shell > main {
@@ -493,6 +493,13 @@ h1 {
   }
 }
 
+@media (max-width: 25rem) {
+  .contact-links {
+    display: grid;
+    grid-template-columns: repeat(2, max-content);
+  }
+}
+
 @media (max-width: 24rem) {
   .site-shell:not(.site-shell--home) {
     width: calc(100% - 2rem);
@@ -500,10 +507,5 @@ h1 {
 
   .site-header nav {
     column-gap: 0.85rem;
-  }
-
-  .contact-links {
-    display: grid;
-    grid-template-columns: repeat(2, max-content);
   }
 }
