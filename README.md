@@ -17,7 +17,7 @@ description: A short sentence for the writing archive.
 ---
 ```
 
-Write the article below the front matter using Markdown. Writing and Projects appear in the homepage and navigation when they have entries.
+Write the article below the front matter using Markdown. Posts and projects appear under their homepage headings as you add them. The corresponding navigation links appear when each section has entries.
 
 ## Preview locally
 
