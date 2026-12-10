@@ -216,6 +216,12 @@ h1 {
   font: 1.25rem/1.6 var(--serif);
 }
 
+.hero .home-update {
+  margin-top: 1rem;
+  color: var(--muted);
+  font: 0.9rem/1.55 var(--sans);
+}
+
 .contact-links {
   display: flex;
   flex-wrap: wrap;
