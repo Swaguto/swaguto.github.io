@@ -243,7 +243,7 @@ h1 {
 }
 
 .hero {
-  padding-block: clamp(2.75rem, 7vw, 5rem) 2.75rem;
+  padding-block: clamp(2rem, 5vw, 3.75rem) 2.75rem;
 }
 
 .page-heading p,
@@ -255,9 +255,36 @@ h1 {
   line-height: 1.55;
 }
 
-.hero p {
-  max-width: 38rem;
-  font: clamp(1.15rem, 2vw, 1.3rem)/1.65 var(--serif);
+.home-intro {
+  display: flow-root;
+  color: light-dark(#333440, #eaece6);
+  font: 1.05rem/1.8 Lora, var(--serif);
+}
+
+.home-intro p + p {
+  margin-top: 0.9rem;
+}
+
+.home-intro a {
+  color: light-dark(#365fc9, #a8bcff);
+  text-decoration: none;
+}
+
+.home-intro a:hover {
+  text-decoration: underline;
+}
+
+.home-portrait {
+  float: right;
+  width: 12.5rem;
+  height: auto;
+  aspect-ratio: 1;
+  margin: 0.1rem 0 0.75rem 1.5rem;
+  border: 1px solid var(--rule);
+  border-radius: 50%;
+  object-fit: cover;
+  shape-outside: circle(50%);
+  shape-margin: 0.5rem;
 }
 
 .hero .home-update {
@@ -548,6 +575,12 @@ h1 {
 }
 
 @media (max-width: 39rem) {
+  .home-portrait {
+    width: clamp(7rem, 34vw, 8.75rem);
+    margin-left: 0.9rem;
+    shape-margin: 0.35rem;
+  }
+
   .site-shell--home .site-heading {
     grid-template-columns: minmax(0, 1fr) auto;
   }

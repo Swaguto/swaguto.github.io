@@ -1,8 +1,17 @@
 ---
 layout: default
+portrait: /assets/images/rohith-iruku.jpg
 ---
 <header class="hero">
-  <p>I’m a student at the University of Guelph working on machine learning and robotics, previously worked @ RBC in high school</p>
+  <div class="home-intro">
+    {% if page.portrait %}
+    <img class="home-portrait" src="{{ page.portrait | relative_url }}" alt="Rohith Iruku" width="200" height="200">
+    {% endif %}
+    <p>Hi, I’m Rohith, a mechatronics engineering student at the <a href="https://www.uoguelph.ca/">University of Guelph</a>. I’m interested in how robots learn from people and what it takes to get those skills working on real hardware.</p>
+    <p>My work so far has focused on dexterous manipulation and simulation. For <a href="https://github.com/Swaguto/NVIDIA-V2D-Challenge">NVIDIA’s Video-to-Policy Challenge</a>, I helped turn human demonstrations into training data for simulated robot hands. I’ve also contributed to WATonomous’s driving simulator.</p>
+    <p>I’m working on robot learning for sustainable agriculture with the <a href="https://robolab.ca/">Robotics Institute at Guelph</a>. Before university, I worked at RBC in software engineering and site reliability.</p>
+    <p>If you’re working on something similar, feel free to <a href="mailto:{{ site.contact_email | escape }}">get in touch</a>.</p>
+  </div>
   <p class="home-update">I’ll be updating this site over the next few weeks, with more to share toward the end of December.</p>
 </header>
 

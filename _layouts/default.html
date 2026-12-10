@@ -10,6 +10,9 @@
   <script src="{{ '/assets/js/theme.js' | relative_url }}"></script>
   {% feed_meta %}
   <link rel="canonical" href="{{ page.url | absolute_url }}">
+  {% if page.url == '/' %}
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora&amp;display=swap">
+  {% endif %}
   <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
 </head>
 <body>
