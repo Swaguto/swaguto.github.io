@@ -23,7 +23,10 @@
           <a href="#writing">Blog</a>
           <a href="#projects">Projects</a>
         </nav>
-        {% include theme-switch.html %}
+        <div class="home-tools">
+          {% include contact-links.html %}
+          {% include theme-switch.html %}
+        </div>
         {% else %}
         <a class="wordmark" href="{{ '/' | relative_url }}">{{ site.short_title | escape }}</a>
         {% include theme-switch.html %}
