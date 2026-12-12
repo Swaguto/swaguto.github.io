@@ -23,10 +23,7 @@
           <a href="#writing">Blog</a>
           <a href="#projects">Projects</a>
         </nav>
-        <div class="home-tools">
-          {% include contact-links.html %}
-          {% include theme-switch.html %}
-        </div>
+        {% include theme-switch.html %}
         {% else %}
         <a class="wordmark" href="{{ '/' | relative_url }}">{{ site.short_title | escape }}</a>
         {% include theme-switch.html %}
@@ -51,10 +48,12 @@
       {{ content }}
     </main>
 
+    {% unless page.url == '/' %}
     <footer class="site-footer">
       <span>{{ site.title | escape }}</span>
       <a href="{{ site.github_profile }}">GitHub</a>
     </footer>
+    {% endunless %}
   </div>
 </body>
 </html>
