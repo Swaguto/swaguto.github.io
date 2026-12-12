@@ -242,6 +242,27 @@ h1 {
   padding-block: 1.35rem 2.5rem;
 }
 
+.hero-profile {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 9.5rem;
+  align-items: start;
+  gap: 1.1rem clamp(1.5rem, 5vw, 2.75rem);
+}
+
+.hero-bio p + p {
+  margin-top: 0.85rem;
+}
+
+.hero-portrait {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  border: 1px solid var(--rule);
+  border-radius: 0.5rem;
+  object-fit: cover;
+}
+
 .page-heading p,
 .lede {
   max-width: 36rem;
@@ -530,6 +551,17 @@ h1 {
 
   .home-navigation {
     column-gap: 0.75rem;
+  }
+}
+
+@media (max-width: 32rem) {
+  .hero-profile {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-portrait {
+    grid-row: 1;
+    width: 6.5rem;
   }
 }
 

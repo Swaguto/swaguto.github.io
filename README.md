@@ -5,6 +5,7 @@ The source for [swaguto.github.io](https://swaguto.github.io/). GitHub Pages bui
 ## Edit the site
 
 - **Introduction** — Edit `index.html`. Profile links and the public email address are in `_config.yml`.
+- **Portrait** — Replace `assets/images/portrait.jpg` with a square photo. To use a different filename, update `portrait` in `index.html`.
 - **Projects** — Replace `[]` in `_data/projects.yml` with entries containing `title`, `topic`, `url`, and `description`. The first two appear on the homepage.
 - **Writing** — Add a Markdown file to `_posts/` named `YYYY-MM-DD-short-title.md`. The archive and homepage update automatically. Keep the filename stable to preserve its URL.
 

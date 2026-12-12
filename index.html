@@ -1,8 +1,15 @@
 ---
 layout: default
+portrait: /assets/images/portrait.jpg
 ---
 <header class="hero">
-  <p>I’m a student at the <a href="https://www.uoguelph.ca/">University of Guelph</a> working on machine learning and robotics. I previously worked at RBC in high school.</p>
+  <div class="hero-profile">
+    <div class="hero-bio">
+      <p>I’m a mechatronics engineering student at the <a href="https://www.uoguelph.ca/">University of Guelph</a>. I work on robot learning for sustainable agriculture with the <a href="https://robolab.ca/">Robotics Institute at Guelph</a>. I previously worked at RBC in high school.</p>
+      <p>I’m interested in dexterous manipulation and how robots learn from human demonstrations. I use Isaac Sim and am building an RX1 arm to study how policies trained in simulation hold up on real hardware.</p>
+    </div>
+    <img class="hero-portrait" src="{{ page.portrait | relative_url }}" alt="Portrait of Rohith Iruku" width="480" height="480">
+  </div>
   {% include contact-links.html %}
   <p class="home-update">I’ll be updating this site over the next few weeks, with more to share toward the end of December.</p>
 </header>
